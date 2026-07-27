@@ -1,0 +1,26 @@
+{
+    "name": "sigma/otp-system",
+    "description": "Sistem Verifikasi OTP (One Time Password) profesional, aman, dan modern menggunakan PHP Native & MySQL.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sigma Developer",
+            "email": "dev@sigma-otp.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2.0",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sigma\\": "classes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}

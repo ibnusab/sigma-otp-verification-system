@@ -1,0 +1,6 @@
+{
+  "name": "Sigma OTP Verification System",
+  "description": "Sistem Verifikasi OTP (One Time Password) profesional, aman, modern, dan responsive menggunakan PHP Native & MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
